@@ -8,7 +8,7 @@ argument-hint: "[CP-YYMM-NN]"
 
 Đọc trước: `references/quy-tac.md`, `references/kien-thuc/media-plan.md`, `references/kien-thuc/pheu-va-retargeting.md`,
 `references/nen-tang/meta-ads.md`, `references/nen-tang/tiktok-ads.md`, `references/ma-va-trang-thai.md`,
-`chien-dich/<CP>/01-strategy.md`, `02-content.md`, `03-creative-brief.md`, `04-funnel.md` (nếu có), `ho-so.md`.
+`chien-dich/<CP>/01-strategy.md`, `02-content.md`, `03-creative-brief.md`, `04-funnel.md` (nếu có), `00-chon-content.md` + `chon-content.csv` (Content đã chọn, nếu có), `ho-so.md`.
 
 ## Bước 0 – Đầu vào
 Mục tiêu chiến dịch, sản phẩm/giá/biên lợi nhuận/Offer đã xác minh, nhóm khách, điểm đến, **tổng ngân sách và thời gian được duyệt**,

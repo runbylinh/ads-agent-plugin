@@ -1,6 +1,6 @@
 ---
 name: start
-description: Bộ điều phối Agent Ads (Meta Ads & TikTok Ads) — đọc trạng thái thư mục ads-workspace, hỏi chế độ Planning hay Execution, tóm tắt chiến dịch đang có, đề xuất bước tiếp theo và chạy đúng lệnh (strategy, content, video, creative, variation, media-plan, budget, funnel, meta-setup, tiktok-setup, report, optimize, scale), giữ các điểm duyệt D1–D6. Dùng khi người dùng gõ /ads:start, nói "chạy agent ads", "làm quảng cáo cho brand X", "lên plan ads", "tiếp tục chiến dịch quảng cáo", hoặc yêu cầu việc quảng cáo mà chưa rõ bước nào.
+description: Bộ điều phối Agent Ads (Meta Ads & TikTok Ads) — đọc trạng thái thư mục ads-workspace, hỏi chế độ Planning hay Execution, tóm tắt chiến dịch đang có, đề xuất bước tiếp theo và chạy đúng lệnh (chon-content, strategy, content, video, creative, variation, media-plan, budget, funnel, meta-setup, tiktok-setup, report, optimize, scale), giữ các điểm duyệt D1–D6. Dùng khi người dùng gõ /ads:start, nói "chạy agent ads", "làm quảng cáo cho brand X", "lên plan ads", "tiếp tục chiến dịch quảng cáo", hoặc yêu cầu việc quảng cáo mà chưa rõ bước nào.
 argument-hint: "[mô tả việc cần làm hoặc mã chiến dịch CP-YYMM-NN]"
 ---
 
@@ -19,6 +19,7 @@ Hỏi (một lần, ngắn) nếu chưa rõ: chế độ **Planning** (lập k�
 ## Bước 3 – Chọn lệnh theo trạng thái
 | Trạng thái chiến dịch | Lệnh tiếp theo |
 | --- | --- |
+| Đã có Content Plan / bài Organic muốn đem chạy | `/ads:chon-content` (D0) → `/ads:strategy` |
 | Chưa có Strategy | `/ads:strategy` |
 | Strategy đã duyệt (D1), chưa có nội dung | `/ads:content` (thông điệp, Hook, Copy) → `/ads:creative` (Brief) |
 | Brief đã duyệt (D2) | `/ads:video` (kịch bản) · `/ads:variation` (biến thể) · bàn giao Design/Video |

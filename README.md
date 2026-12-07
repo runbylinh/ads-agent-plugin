@@ -19,7 +19,7 @@ Sau đó mở Claude Code trong thư mục dự án và gõ `/ads:setup`.
 
 | Chế độ | Việc | Lệnh |
 |---|---|---|
-| Planning | Chiến lược, nội dung, Creative, phễu, Media Plan, ngân sách | strategy, content, video, creative, variation, funnel, media-plan, budget |
+| Planning | Chọn Content có sẵn, chiến lược, nội dung, Creative, phễu, Media Plan, ngân sách | chon-content, strategy, content, video, creative, variation, funnel, media-plan, budget |
 | Execution | Thiết lập, báo cáo, tối ưu, scale | meta-setup, tiktok-setup, report, optimize, scale |
 
 ## Lệnh
@@ -28,6 +28,7 @@ Sau đó mở Claude Code trong thư mục dự án và gõ `/ads:setup`.
 |---|---|---|
 | `/ads:start` | Điều phối | Đọc trạng thái, gợi ý bước tiếp theo |
 | `/ads:setup` | Cài đặt | Workspace, hồ sơ doanh nghiệp, kết nối MCP |
+| `/ads:chon-content` | 02 Content Ads | Chọn Content có sẵn để chạy – Duyệt D0 |
 | `/ads:strategy` | 01 Strategy & Research | `01-strategy.md` – Duyệt D1 |
 | `/ads:content` | 02 Content Ads | Angle, Hook, Primary Text/Headline/Ad text – Duyệt D3 |
 | `/ads:video` | 02 Content Ads | Kịch bản video quảng cáo, UGC |
@@ -62,7 +63,7 @@ Nếu máy có plugin content/design/video, Agent Ads giao Brief; không có th�
 ## Cấu trúc
 
 ```
-skills/        15 lệnh
+skills/        16 lệnh
 agents/        ads-analyst (đọc số), creative-qa (soát Creative)
 references/    quy tắc, kiến thức Ads, đặc tả Meta/TikTok
 templates/     hồ sơ, cấu hình, brief, kịch bản, Ads Plan, Performance Log

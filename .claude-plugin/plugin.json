@@ -1,6 +1,6 @@
 {
   "name": "ads",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Agent Ads chuyên Meta Ads và TikTok Ads: phân tích bài toán, Content Ads & Creative (Hook, Angle, Copy, Video, Image, UGC, Carousel, biến thể, chuyển đổi Meta ↔ TikTok), Media Plan & ngân sách, phễu và cấu trúc chiến dịch, hướng dẫn thiết lập, báo cáo, tối ưu và scale. Hai chế độ Planning và Execution trong một agent; mọi quyết định ngân sách, xuất bản, bật/tắt quảng cáo do người phụ trách duyệt.",
   "author": {
     "name": "ads-agent"

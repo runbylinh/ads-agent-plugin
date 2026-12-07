@@ -7,10 +7,10 @@ argument-hint: "[bài toán/dịp, ví dụ: đẩy set quà Tết]"
 # /ads:strategy
 
 Đọc trước: `references/quy-tac.md`, `references/kien-thuc/tu-duy-quang-cao.md`, `references/kien-thuc/pheu-va-retargeting.md` (mục 1–2),
-`references/nen-tang/meta-ads.md` + `tiktok-ads.md` (mục mục tiêu), `ads-workspace/ho-so.md`. (Đường dẫn tính từ `${CLAUDE_PLUGIN_ROOT}`.)
+`references/nen-tang/meta-ads.md` + `tiktok-ads.md` (mục mục tiêu), `ads-workspace/ho-so.md`, `chien-dich/<CP>/00-chon-content.md` (nếu đã chọn Content có sẵn). (Đường dẫn tính từ `${CLAUDE_PLUGIN_ROOT}`.)
 
 ## Bước 0 – Tạo chiến dịch
-Mã `CP-YYMM-NN` (NN tăng theo số thư mục đã có), thư mục `ads-workspace/chien-dich/<CP>/` + `trang-thai.md`.
+Đã có `CP` từ `/ads:chon-content` → dùng tiếp, không tạo mới. Chưa có: mã `CP-YYMM-NN` (NN tăng theo số thư mục đã có), thư mục `ads-workspace/chien-dich/<CP>/` + `trang-thai.md`.
 Hỏi tên chiến dịch, thời gian chạy, nền tảng dự kiến (Meta / TikTok / cả hai / chưa biết).
 
 ## Bước 1 – Bài toán kinh doanh (bảng 6 câu)

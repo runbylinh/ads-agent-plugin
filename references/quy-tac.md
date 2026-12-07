@@ -55,6 +55,7 @@ Mọi đề xuất tối ưu là **đề xuất**; người phụ trách quyết
 ## 5. Điểm duyệt (DỪNG và hỏi)
 | Mã | Duyệt gì | Skill |
 | --- | --- | --- |
+| D0 | Danh sách Content có sẵn được chọn chạy quảng cáo | chon-content |
 | D1 | Ads Strategy (bài toán, mục tiêu, nhóm khách, thông điệp) | strategy |
 | D2 | Creative Brief | creative |
 | D3 | Bộ Creative Ads + checklist trước khi chạy | content, video, variation |

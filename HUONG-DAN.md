@@ -1,6 +1,7 @@
 # Hướng dẫn dùng nhanh
 
 1. `/ads:setup` – tạo `ads-workspace/`, điền hồ sơ (sản phẩm, giá, Offer, khách hàng, điểm đến, nguồn lực). Thiếu gì agent ghi `[CẦN XÁC NHẬN]`, không tự bịa.
+1b. `/ads:chon-content` – đã có Content Plan/bài Organic: chọn bài đem chạy, phân loại Giữ nguyên / Sửa CTA / Tái định dạng / Chưa nên chạy. Duyệt D0.
 2. `/ads:strategy` – tạo chiến dịch `CP-YYMM-NN`, kiểm 4 điều kiện chạy Ads, chọn mục tiêu, nền tảng, nhóm khách, Angle. Duyệt D1.
 3. `/ads:creative` → `/ads:content` → `/ads:video` → `/ads:variation` – Brief, chữ, kịch bản, biến thể. Duyệt D2, D3.
 4. `/ads:funnel` → `/ads:media-plan` → `/ads:budget` – phễu, cấu trúc, lịch, ngân sách, KPI, ngưỡng. Duyệt D4.
