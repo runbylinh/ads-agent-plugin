@@ -1,0 +1,17 @@
+{
+  "name": "ads-agent-dev",
+  "owner": {
+    "name": "ads-agent"
+  },
+  "metadata": {
+    "description": "Bản phát triển Agent Ads (Meta Ads & TikTok Ads)"
+  },
+  "plugins": [
+    {
+      "name": "ads",
+      "source": "./",
+      "description": "Agent Ads chuyên Meta Ads và TikTok Ads: Strategy, Content Ads & Creative, Media Plan, Funnel, Setup, Report, Optimize, Scale. Hai chế độ Planning và Execution.",
+      "version": "0.1.0"
+    }
+  ]
+}

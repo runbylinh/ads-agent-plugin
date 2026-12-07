@@ -1,0 +1,4 @@
+Campaign name,Ad set name,Ad name,Reporting starts,Reporting ends,Amount spent (VND),Impressions,Reach,Link clicks,Clicks (all),Results,Result indicator,3-second video plays,ThruPlays,Purchases conversion value
+BRAND-TET-META-01,BRAND-TET-META-01-AS01,BRAND-TET-META-01-AS01-AD01 | CR-2612-01-v1 | mo-hop,2026-12-01,2026-12-07,"1.500.000",100000,40000,1200,2500,60,messaging_conversations,30000,9000,
+BRAND-TET-META-01,BRAND-TET-META-01-AS01,BRAND-TET-META-01-AS01-AD02 | CR-2612-02-v1 | huong-dan,2026-12-01,2026-12-07,"1.000.000",80000,50000,400,1500,10,messaging_conversations,12000,2000,
+BRAND-TET-META-01,BRAND-TET-META-01-AS02,BRAND-TET-META-01-AS02-AD01 | CR-2612-01-v1 | mo-hop,2026-12-01,2026-12-07,"500.000",500,450,5,9,0,messaging_conversations,100,20,

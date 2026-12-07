@@ -1,0 +1,25 @@
+{
+  "thuong_hieu": "",
+  "ma_thuong_hieu": "BRAND",
+  "tien_te": "VND",
+  "nen_tang": ["meta", "tiktok"],
+  "ket_noi": {
+    "meta_ads_mcp": false,
+    "tiktok_ads_mcp": false
+  },
+  "nguong": {
+    "_ghi_chu": "Chỉ điền số người dùng đã duyệt. null = chưa đặt, Agent không cảnh báo theo chỉ số đó.",
+    "cpa_toi_da": null,
+    "cpl_toi_da": null,
+    "chi_phi_tin_nhan_toi_da": null,
+    "roas_toi_thieu": null,
+    "link_ctr_toi_thieu": null,
+    "cpm_toi_da": null,
+    "frequency_toi_da": null,
+    "hook_rate_toi_thieu": null,
+    "so_ngay_toi_thieu_danh_gia": null,
+    "hien_thi_toi_thieu_danh_gia": null
+  },
+  "che_do_ghi_nen_tang": "khong",
+  "_che_do_ghi_nen_tang": "khong = chỉ hướng dẫn; tam-dung = được tạo chiến dịch ở trạng thái PAUSED sau khi người dùng duyệt từng lần"
+}
